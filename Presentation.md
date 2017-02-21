@@ -6,6 +6,12 @@ Docktor allows you to watch for your container working together.
 
 Performance, metrics and needed resources of your containers will be shown such as graphic components in real time.
 
+Application based on nodejs client / server.
+
+Docker engine Api provide from https://github.com/apocas/dockerode
+
+Docker state api need to be implemented by us
+
 ## About the author ##
 Docker give me a lot flexity and powerfull management.
 
